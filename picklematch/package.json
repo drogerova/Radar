@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "expo-router/entry",
   "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
     "@expo-google-fonts/manrope": "^0.4.3",
     "@expo-google-fonts/space-grotesk": "^0.4.1",
     "@expo/ui": "~58.1.0",

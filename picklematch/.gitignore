@@ -45,3 +45,4 @@ example
 # PickleMatch
 .env
 e2e/screens/
+dist-demo/

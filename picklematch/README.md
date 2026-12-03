@@ -38,6 +38,12 @@ npm run web                 # http://localhost:8081 (do not run Metro with CI=1,
 ```
 Then sign in on the login screen with one of the "Demo" buttons (Anna, Tomáš, Petra, Jakub…).
 
+## Self-contained web demo (no server)
+```bash
+node scripts/build-demo.mjs        # -> dist-demo/, a static site you can host anywhere
+```
+With `EXPO_PUBLIC_DEMO=1`, supabase-js gets an in-browser `fetch` (`src/lib/demoFetch.ts`) that runs the same migrations, RLS and seed in PostgreSQL compiled to WebAssembly (PGlite). Data lives only in that browser tab and is reset on reload. Passwords in the demo use a simplified hash (demo-only, never for real accounts).
+
 ## Tests
 ```bash
 npm test                    # DB tests (create their own DB picklematch_test)
